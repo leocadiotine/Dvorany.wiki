@@ -36,9 +36,12 @@ When the leds blink, you can undo the connection.
 
 ###3c: Upload the new firmware
 Open the terminal, `cd` to the Dvorany source code folder and run the following commands:
-    dfu-programmer atmega16u2 erase
-    dfu-programmer atmega16u2 flash Arduino-keyboard-0.3.hex 
-    dfu-programmer atmega16u2 reset
+
+```
+dfu-programmer atmega16u2 erase
+dfu-programmer atmega16u2 flash Arduino-keyboard-0.3.hex 
+dfu-programmer atmega16u2 reset
+```
 
 ##And, you're done!
 Unplug your Arduino, plug the USB keyboard to the host shield and plug your Arduino back again. Now you can profit and use **Dvor**ak **Any**where!
