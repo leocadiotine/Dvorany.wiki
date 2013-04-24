@@ -10,8 +10,10 @@ If you want to be able to upload code again to your Arduino, you must re-flash t
 * Put your Arduino in DFU mode;
 * Run the following commands on your already open Terminal window:
 
-    dfu-programmer atmega16u2 erase
-    dfu-programmer atmega16u2 flash Arduino-usbserial-atmega16u2-Uno-Rev3.hex 
-    dfu-programmer atmega16u2 reset
+```
+dfu-programmer atmega16u2 erase
+dfu-programmer atmega16u2 flash Arduino-usbserial-atmega16u2-Uno-Rev3.hex
+dfu-programmer atmega16u2 reset
+```
 
-Unplug your Arduino and plug it back again. Now it's back to the factory settings and you can upload code to it again.
+Unplug your Arduino and plug it back again. Now it's back to the factory settings and you can upload code to it.
