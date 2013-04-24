@@ -19,7 +19,7 @@ Then, you'll have to attach your shield to your Arduino board. The picture below
 * If you don't have the Arduino SDK, you must [install it](http://arduino.cc/en/Guide/HomePage);
 * Then you have to download the [USB Host Shield library](https://github.com/felis/USB_Host_Shield/) and [install it as a library on your Arduino SDK](http://arduino.cc/en/Guide/Libraries);
 * After that, you must clone the [Dvorany source code](https://github.com/leocadiotine/Dvorany);
-* Finally, got to the Dvorany project, open the dvorany/dvorany.ino file on the Arduino app and click *upload*.
+* Finally, go to the Dvorany project, open the dvorany/dvorany.ino file on the Arduino app and click *upload*.
 
 ##Step 3: flashing the custom firmware to the Arduino
 The USB port on the Arduino Uno is used, by default, to upload code to the board. But we want the Arduino to act like a USB input device, so we need to flash a custom firmware to change the default behaviour of the port.
