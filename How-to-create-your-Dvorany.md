@@ -1,4 +1,4 @@
-*__Disclaimer__: to create a Dvorany, you'll need to flash a custom firmware to your Arduino. But don't worry, you can always fall back to the factory firmware if you want to use your arduino on a different project. Instructions on how to do this can be found [here]()*
+*__Disclaimer__: to create a Dvorany, you'll need to flash a custom firmware to your Arduino. But don't worry, you can always fall back to the factory firmware if you want to use your arduino on a different project. Instructions on how to do this can be found [here](https://github.com/leocadiotine/Dvorany/wiki/Resetting-your-Uno-R3%27s-default-firmware).*
 
 The instructions below are for the [Arduino Uno R3](http://arduino.cc/en/Main/arduinoBoardUno) and the [Sparkfun version of the USB shield](https://www.sparkfun.com/products/9947).
 
