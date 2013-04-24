@@ -28,9 +28,9 @@ The USB port on the Arduino Uno is used, by default, to upload code to the board
 To upload the new firmware to the Arduino, we're going to use Atmel USB DFU Programmer. you must [download and install it](http://sourceforge.net/projects/dfu-programmer/files/dfu-programmer/0.6.0/).
 
 ###3b: Put the Arduino in DFU mode
-To be able to upload the firmware to your Arduino, you must first put it in DFU mode. To do that, you must briefly touch the ground and reset pins on the ISP header, just like the picture below:
+To be able to upload the firmware to your Arduino, you must first put it in DFU mode. To do that, plug your Arduino to your USB port and briefly connect the ground and reset pins on the ISP header, just like the picture below:
 
-TODO Add picture
+![Put Arduino in DFU mode](https://dl.dropboxusercontent.com/u/5135185/blog/arduino-dfu.jpg)
 
 When the leds blink, you can undo the connection.
 
