@@ -44,6 +44,6 @@ dfu-programmer atmega16u2 reset
 ```
 
 ##And, you're done!
-Unplug your Arduino, plug the USB keyboard to the host shield and plug your Arduino back again. Now you can profit and use **Dvor**ak **Any**where!
+Unplug your Arduino, plug the USB keyboard to the host shield and plug your Arduino back again. Now you can profit and use <b>Dvor</b>ak <b>Any</b>where!
 
 ![Dvorany](https://dl.dropboxusercontent.com/u/5135185/blog/Dvorany.JPG)
