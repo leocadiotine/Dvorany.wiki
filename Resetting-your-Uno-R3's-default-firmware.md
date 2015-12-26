@@ -15,5 +15,6 @@ dfu-programmer atmega16u2 erase
 dfu-programmer atmega16u2 flash Arduino-usbserial-atmega16u2-Uno-Rev3.hex
 dfu-programmer atmega16u2 reset
 ```
+_Note: if you get the (very misleading) error `dfu-programmer: no device present.`, running the commands as root should remedy that._
 
 Unplug your Arduino and plug it back again. Now it's back to the factory settings and you can upload code to it.
