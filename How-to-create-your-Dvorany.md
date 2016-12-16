@@ -7,11 +7,11 @@ Once you get your Arduino Uno R3 and your Sparkfun USB shield, you'll have to do
 
 After soldering, your shield will look like this:
 
-![Soldered header pins](https://dl.dropboxusercontent.com/u/5135185/blog/soldered-headers.jpg)
+![Soldered header pins](http://static.leocad.io/soldered-headers.jpg)
 
 Then, you'll have to attach your shield to your Arduino board. The picture below shows how to dovetail the boards together. You mush push the shield all the way against the Arduino, so the metal parts of the headers are all covered.
 
-![Dovetail between USB shield and Arduino](https://dl.dropboxusercontent.com/u/5135185/blog/dovetail-boards.jpeg)
+![Dovetail between USB shield and Arduino](http://static.leocad.io/dovetail-boards.jpeg)
 
 *__Note__: Sparkfun's USB shield comes with an on-off switch on the top of the board. Make sure that the switch is on before continuing.*
 
@@ -30,7 +30,7 @@ To upload the new firmware to the Arduino, we're going to use Atmel USB DFU Prog
 ###3b: Put the Arduino in DFU mode
 To be able to upload the firmware to your Arduino, you must first put it in DFU mode. To do that, plug your Arduino to your USB port and briefly connect the ground and reset pins on the ISP header, just like the picture below:
 
-![Put Arduino in DFU mode](https://dl.dropboxusercontent.com/u/5135185/blog/arduino-dfu.jpg)
+![Put Arduino in DFU mode](http://static.leocad.io/arduino-dfu.jpg)
 
 When the leds blink, you can undo the connection.
 
@@ -46,4 +46,4 @@ dfu-programmer atmega16u2 reset
 ##And, you're done!
 Unplug your Arduino, plug the USB keyboard to the host shield and plug your Arduino back again. Now you can profit and use <b>Dvor</b>ak <b>Any</b>where!
 
-![Dvorany](https://dl.dropboxusercontent.com/u/5135185/blog/Dvorany.JPG)
+![Dvorany](http://static.leocad.io/Dvorany.JPG)
